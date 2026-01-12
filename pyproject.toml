@@ -1,5 +1,5 @@
 [project]
-name = "mcp-proxy"
+name = "iflow-mcp_sparfenyuk_mcp-proxy"
 description = "A MCP server which proxies requests to a remote MCP server over streamable HTTP or SSE."
 authors = [{ name = "Sergey Parfenyuk", email = "sergey.parfenyuk@gmail.com" }]
 license = { file = "LICENSE" }
